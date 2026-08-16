@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "types": {
+    "int32": {
+      "category": "integer",
+      "signed": true,
+      "bits": 32,
+      "byte_order": "big_endian"
+    },
+    "int64": {
+      "category": "integer",
+      "signed": true,
+      "bits": 64,
+      "byte_order": "big_endian"
+    },
+    "uint32": {
+      "category": "integer",
+      "signed": false,
+      "bits": 32,
+      "byte_order": "big_endian"
+    },
+    "uint64": {
+      "category": "integer",
+      "signed": false,
+      "bits": 64,
+      "byte_order": "big_endian"
+    },
+    "string": {
+      "category": "string",
+      "encoding": "ascii"
+    }
+  }
+}

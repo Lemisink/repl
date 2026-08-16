@@ -1,0 +1,5 @@
+add_subdirectory(boost)
+add_subdirectory(bytepack)
+add_subdirectory(glaze)
+add_subdirectory(httplib)
+add_subdirectory(replxx)
